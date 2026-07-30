@@ -1,0 +1,36 @@
+# Research grants, newest first. Rendered in the CV only.
+#
+# Fields:
+#   id         — short label shown in the CV margin, e.g., "G03"
+#   years      — e.g., "2023 -- 2028"
+#   name       — short name
+#   title      — full title (falls back to name)
+#   amount     — display string, e.g., "$500,000"
+#   amount_num — numeric amount; summed into the CV's total line
+#   role       — e.g., "Sole PI", "Co-PI"
+#   industry   — true for industry gifts/grants
+
+- id: G03
+  years: "2023 -- 2028"
+  name: NSF CAREER
+  title: "CAREER: Toward a Unified Theory of the Perfect Doggie Life"
+  amount: "$500,000"
+  amount_num: 500000
+  role: Sole PI
+  industry: false
+- id: G02
+  years: "2022 -- 2024"
+  name: Industry research gift
+  title: "Unrestricted research gift from Chewy Corp"
+  amount: "$100,000"
+  amount_num: 100000
+  role: PI
+  industry: true
+- id: G01
+  years: "2021 -- 2023"
+  name: Internal seed grant
+  title: "Seed funding from Dogwood University"
+  amount: "$50,000"
+  amount_num: 50000
+  role: Co-PI
+  industry: false

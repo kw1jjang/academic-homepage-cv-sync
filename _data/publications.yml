@@ -1,0 +1,92 @@
+# All papers. One entry per paper.
+#
+# Fields:
+#   title       (required)
+#   authors     (required) — plain text; the PI name (see PI_NAME in sync.py) is bolded in the CV
+#   venue       — short venue string shown on the website (e.g., "NeurIPS 2025")
+#   venue_full  — full venue string used in the CV
+#   year, month — used for sorting (month strings like "Dec." / "December")
+#   type        — preprint | conference | workshop | journal | abstract
+#   selected    — true to show in the website's "Selected Publications" list
+#   url         — link for the title on the website
+#   arxiv       — arXiv id; adds an [Arxiv] label in the CV
+#   award       — e.g., "Best Paper Award" (shown as a badge on web, bolded in CV)
+#   award_type  — oral | long oral | spotlight (stacked under the CV label in blue)
+#   cv_label    — margin label in the CV (e.g., "NeurIPS'25")
+#   location    — conference location (CV only)
+#   links       — extra links: {summary: ..., github: ..., huggingface: ..., dataset: ...}
+#   authors_tex — optional LaTeX override for the author list
+
+- title: 'Learning to Learn from Very Few Treats'
+  authors: Mochi Choi, Kangwook Lee, Bokdol Lee, and Kongi Park
+  venue: NeurIPS 2025
+  year: 2025
+  type: conference
+  url: https://arxiv.org/abs/0000.00001
+  arxiv: '0000.00001'
+  award: null
+  award_type: oral
+  selected: true
+  links:
+    summary: https://example.com/thread-about-the-paper
+    github: https://github.com/example/learning-from-treats
+  venue_full: Conference on Neural Information Processing of Snacks (NeurIPS 2025)
+  location: San Diego, CA, USA
+  month: December
+  cv_label: NeurIPS'25
+
+- title: 'A Simple Baseline That Is Surprisingly Hard to Fetch'
+  authors: Bokdol Lee, Mochi Choi, Kangwook Lee, and Soyeon Choi
+  venue: Arxiv 2025
+  year: 2025
+  type: preprint
+  url: https://arxiv.org/abs/0000.00002
+  arxiv: '0000.00002'
+  selected: true
+  month: June
+
+- title: 'On the Limits of Synthetic Kibble for Instruction Tuning'
+  authors: Kongi Park, Soyeon Choi, Mochi Choi, and Bokdol Lee
+  venue: ICML 2024 Workshop on Good Behavior
+  year: 2024
+  type: workshop
+  url: https://example.com/workshop-paper
+  award: Best Paper Award
+  award_type: null
+  selected: false
+  venue_full: ICML 2024 Workshop on Good Behavior
+  location: Vienna, Austria
+  month: July
+  cv_label: ICMLW'24
+
+- title: 'The Golden Ratio of Food, Exercise, and Sleep: A Survey'
+  authors: Bokdol Lee, Nabi Kim, and Prof. Sundae Kim
+  venue: Transactions on Doggie Life Sciences, 2023
+  year: 2023
+  type: journal
+  url: https://example.com/journal-paper
+  selected: true
+  venue_full: Transactions on Doggie Life Sciences
+  month: March
+  cv_label: TDLS'23
+
+- title: 'A Non-Peer-Reviewed Abstract on Optimal Nap Scheduling'
+  authors: Bokdol Lee
+  venue: Nap Theory Symposium (Abstract), 2022
+  year: 2022
+  type: abstract
+  selected: false
+  venue_full: Annual Symposium on Nap Theory (Abstract)
+  month: September
+  cv_label: NapSym'22
+
+- title: 'An Early Result From Puppyhood'
+  authors: Bokdol Lee and Prof. Sundae Kim
+  venue: ISFT 2015
+  year: 2015
+  type: conference
+  selected: false
+  venue_full: International Symposium on Fetch Theory (ISFT 2015)
+  location: Hong Kong
+  month: June
+  cv_label: ISFT'15

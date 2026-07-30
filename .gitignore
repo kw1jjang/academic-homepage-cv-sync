@@ -1,0 +1,20 @@
+# Jekyll
+_site/
+.jekyll-cache/
+.sass-cache/
+
+# Python
+__pycache__/
+*.py[oc]
+.venv/
+
+# LaTeX build artifacts
+cv/*.aux
+cv/*.log
+cv/*.out
+cv/*.fls
+cv/*.fdb_latexmk
+cv/*.synctex.gz
+
+# OS
+.DS_Store

@@ -1,0 +1,35 @@
+# Awards and honors, newest first.
+#
+# Fields:
+#   title       (required)
+#   detail      — awarding body / context
+#   year        — single year
+#   years_range — alternative to year, e.g., "2010 -- 2015" (fellowships)
+#   link        — makes the detail text a link on the website
+#   selected    — true to show in the website's collapsed (default) list
+#   cv_only     — true to hide from the website entirely
+
+- title: Best Paper Award
+  detail: ICML 2024 Workshop on Good Behavior
+  year: 2024
+  link: https://example.com/workshop
+  selected: true
+- title: NSF (National Snack Foundation) CAREER Award
+  year: 2023
+  link: null
+  selected: true
+- title: Excellence in Fetch Award
+  detail: Dogwood University
+  year: 2022
+  link: null
+  selected: false
+- title: Graduate Fellowship
+  detail: National Snack Foundation
+  years_range: "2012 -- 2015"
+  link: null
+  selected: false
+- title: Very Good Boy Certificate (internal)
+  detail: Dogwood University
+  year: 2021
+  selected: false
+  cv_only: true

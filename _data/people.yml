@@ -1,0 +1,76 @@
+# Lab members and alumni. Order matters: current members first, then alumni.
+#
+# Fields:
+#   name             — prefix alumni with "Dr. " if you like (stripped in the CV)
+#   role             — postdoc | phd | ms | undergrad | visiting | furry
+#   link             — personal homepage
+#   photo            — filename under assets/images/members/
+#   co_advised       — co-advisor name(s), joined with " and " if multiple
+#   co_advised_link  — link for the co-advisor(s)
+#   years            — e.g., "2024 -- present" (postdocs, CV only)
+#   graduation_year  — set for alumni; switches the entry to alumni formatting
+#   current_position — where the alum went, e.g., "Research Scientist @ BigLab"
+#   postdoc_years    — years for postdoc alumni, e.g., "2020 -- 2022"
+#   fellowship         — fellowship note for undergrads (shown in parentheses)
+#   institution      — home institution for visiting researchers
+#   note             — free-text note (used for the furry role)
+
+# Current members
+- name: Mochi Choi
+  role: postdoc
+  link: https://example.com/mochi
+  photo: placeholder-1.png
+  years: "2024 -- present"
+- name: Kongi Park
+  role: phd
+  link: https://example.com/kongi
+  photo: placeholder-2.png
+  co_advised: "Prof. Sundae Kim"
+  co_advised_link: "https://example.com/sundae"
+- name: Kangwook Lee
+  role: ms
+  photo: placeholder-9.png
+- name: Ppoppi Yoon
+  role: undergrad
+  photo: placeholder-3.png
+- name: Soyeon Choi
+  role: undergrad
+  photo: placeholder-10.png
+  fellowship: "Snack Logistics Fellowship"
+- name: Coco Tanaka
+  role: visiting
+  photo: placeholder-4.png
+  institution: Maltese Institute of Technology
+- name: Nabi Kim
+  role: furry
+  photo: placeholder-5.png
+  note: "feline, adversarial reviewer"
+
+# Alumni
+- name: Dr. Baduk Jung
+  role: phd
+  link: https://example.com/baduk
+  photo: placeholder-6.png
+  graduation_year: 2024
+  current_position: "Research Scientist @ BigKibble"
+- name: Sunji Han
+  role: ms
+  photo: placeholder-7.png
+  graduation_year: 2023
+  current_position: "Fetch Engineer @ Zoomies Inc."
+- name: Dr. Kkomi Seo
+  role: postdoc
+  photo: placeholder-8.png
+  graduation_year: 2022
+  postdoc_years: "2020 -- 2022"
+  current_position: "Assistant Professor @ Squirrel State University"
+- name: Danbi Oh
+  role: undergrad
+  graduation_year: 2023
+  fellowship: "Undergraduate Snack Research Fellowship"
+  current_position: "PhD student @ University of Barkeley"
+- name: Haetae Lim
+  role: visiting
+  graduation_year: 2023
+  institution: Overseas Dog Park University
+  current_position: "PhD student @ Overseas Dog Park University"

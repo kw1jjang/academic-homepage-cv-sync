@@ -1,0 +1,28 @@
+# Courses taught, grouped by institution (order of first appearance is kept).
+#
+# Fields:
+#   institution (required)
+#   course      (required)
+#   semester    — e.g., "Fall 2024" or "Spring 2025, Spring 2024"
+#   enrollment  — number of students (CV only)
+#   evaluation  — course evaluation score (CV only)
+#   link        — course webpage (website only)
+#   role        — e.g., "Teaching Assistant" (for courses you didn't run yourself)
+#   award       — teaching award tied to this course
+
+- institution: Dogwood University
+  course: PHIL 900 Advanced Topics in the Purpose of Life
+  semester: Fall 2024
+  enrollment: 25
+  evaluation: "4.8/5.0"
+  link: https://example.com/phil900
+- institution: Dogwood University
+  course: KIN 500 Introduction to Fetch Mechanics
+  semester: "Spring 2024, Spring 2023"
+  enrollment: 120
+  evaluation: "4.2/5.0"
+- institution: University of Barkeley
+  course: MATH 200 Probability and Random Naps
+  semester: Fall 2015
+  role: Teaching Assistant
+  award: Outstanding Teaching Assistant Award

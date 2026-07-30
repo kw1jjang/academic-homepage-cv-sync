@@ -1,0 +1,56 @@
+# Education, academic appointments, and work experience.
+#
+# appointments: title, department, institution, years, mentor, note
+# education:    degree, field, institution, years, year, advisor, note
+# work:         title, company, years
+#               (entries whose title contains "Intern" are skipped in the CV's
+#                Industry Experience section)
+
+appointments:
+- title: Associate Professor
+  department: Comparative Doggie Studies
+  institution: Dogwood University
+  years: "2024.07 -- 2025.06"
+- title: Assistant Professor
+  department: Comparative Doggie Studies
+  institution: Dogwood University
+  years: "2018.08 -- 2024.06"
+- title: Postdoctoral Fellow
+  institution: Institute for Advanced Napping
+  years: "2016.06 -- 2018.07"
+  mentor: Prof. Sundae Kim
+  note: "Joint appointment with the Center for Squirrel Observation"
+
+education:
+- degree: Student
+  field: Elite Gifted Dog Studies
+  institution: International School for Elite Gifted Dogs
+  years: "2025.09 -- present"
+  year: "present"
+  note: "Montmartre Hill No. 1"
+- degree: Ph.D.
+  field: Kinesiology
+  institution: National University of Fetch Sciences
+  years: "2013.08 -- 2016.05"
+  year: "2016"
+  advisor: Prof. Sundae Kim
+- degree: Ph.D.
+  field: Mathematics
+  institution: Maltese Institute of Technology
+  years: "2011.08 -- 2013.05"
+  year: "2013"
+  note: "Thesis: The Golden Ratio, Revisited"
+- degree: Ph.D.
+  field: Philosophy
+  institution: University of Barkeley
+  years: "2008.08 -- 2011.05"
+  year: "2011"
+  note: "Thesis: On the Purpose of the Ball"
+
+work:
+- title: Research Scientist (part-time)
+  company: Bokdol & Co.
+  years: "2022.01 -- present"
+- title: Treat Tasting Intern
+  company: Big Kibble Inc.
+  years: "2013.06 -- 2013.09"

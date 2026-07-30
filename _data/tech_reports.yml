@@ -1,0 +1,19 @@
+# Tech reports / blog-style artifacts that are not formal publications.
+#
+# Fields: title, authors, year, month, url, arxiv, links {summary, github, huggingface}
+
+- title: 'Notes on Evaluating Squirrel Detectors in the Wild'
+  authors: Bokdol Lee and Lab Members
+  year: 2025
+  month: Nov.
+  url: https://example.com/blog/squirrel-detector-notes
+  links:
+    github: https://github.com/example/squirrel-detector-notes
+    summary: https://example.com/thread-about-the-report
+
+- title: 'A Minimal Harness for Reproducible Zoomie Benchmarks'
+  authors: Kongi Park and Bokdol Lee
+  year: 2025
+  month: Apr.
+  arxiv: '0000.00003'
+  url: https://arxiv.org/abs/0000.00003

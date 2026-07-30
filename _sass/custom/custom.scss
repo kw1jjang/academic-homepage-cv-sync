@@ -1,0 +1,147 @@
+// Custom styles for the academic homepage template.
+// Copyright (c) 2026 Kangwook Lee. MIT licensed; see LICENSE.txt.
+
+// Hide sidebar, mobile menu, and search
+.side-bar,
+.site-header,
+.site-nav,
+.search,
+.search-button {
+  display: none !important;
+}
+
+// Remove left margin, center content
+.main {
+  margin-left: auto !important;
+  margin-right: auto !important;
+  max-width: 900px;
+  padding: 2rem 1.5rem;
+}
+
+.main-content-wrap {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+// Consistent base font size for all content
+.main-content {
+  font-size: 0.8rem;
+  line-height: 1.6;
+
+  h1 { font-size: 1.48rem !important; }
+  h2 { font-size: 1.0rem !important; }
+  h3 { font-size: 0.9rem !important; }
+  h4 { font-size: 0.85rem !important; }
+
+  ul, ol, li, p {
+    font-size: inherit;
+    line-height: inherit;
+  }
+}
+
+// Section dividers
+.main-content h2 {
+  border-bottom: 2px solid #e8e8e8;
+  padding-bottom: 0.4rem;
+  margin-top: 2.5rem;
+  margin-bottom: 1rem;
+}
+
+// Hero / bio header
+.hero-header {
+  margin-bottom: 2rem;
+
+  img {
+    float: left;
+    margin-right: 1.5em;
+    margin-bottom: 1em;
+    border-radius: 6px;
+  }
+
+  &::after {
+    content: "";
+    display: table;
+    clear: both;
+  }
+}
+
+// Section header with inline toggle
+.section-header {
+  display: flex;
+  align-items: baseline;
+  gap: 0.8em;
+  border-bottom: 2px solid #e8e8e8;
+  padding-bottom: 0.4rem;
+  margin-top: 2.5rem;
+  margin-bottom: 1rem;
+
+  h2 {
+    border-bottom: none !important;
+    margin-top: 0 !important;
+    margin-bottom: 0 !important;
+    padding-bottom: 0 !important;
+  }
+}
+
+// Publication toggle button
+.pub-toggle-btn {
+  display: inline-block;
+  padding: 0.2em 0.7em;
+  font-size: 0.7rem;
+  color: #fff;
+  background-color: #7253ed;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  white-space: nowrap;
+
+  &:hover {
+    background-color: #5a3fd4;
+  }
+}
+
+// People list
+.people-list {
+  ul {
+    padding-left: 1.2em;
+  }
+
+  li {
+    margin-bottom: 0.15em;
+  }
+
+}
+
+img.member-icon {
+  width: 20px !important;
+  height: 20px !important;
+  object-fit: cover;
+  border-radius: 3px;
+  vertical-align: middle;
+  margin-right: 0.3em;
+}
+
+// Award label styling
+.label-award {
+  color: #e04e39;
+  font-weight: bold;
+  background-color: transparent !important;
+  border: none !important;
+  padding: 0 !important;
+  font-size: inherit !important;
+  vertical-align: baseline !important;
+}
+
+// Mobile responsive
+@media (max-width: 768px) {
+  .main {
+    padding: 1rem;
+  }
+
+  .hero-header img {
+    float: none;
+    display: block;
+    margin: 0 auto 1em auto;
+  }
+}

@@ -1,0 +1,56 @@
+title: Bokdol Lee
+description: Bokdol Lee — Academic Homepage
+baseurl: "" # the subpath of your site, e.g. /blog
+url: "https://your-username.github.io" # the base hostname & protocol for your site
+search_enabled: false
+
+permalink: pretty
+# Files kept in the repo but not published as part of the site.
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - LICENSE.txt
+  - README.md
+  - CLAUDE.md
+  - sync.py
+  - pyproject.toml
+  - cv/            # the .tex source; the compiled CV.pdf at the root IS published
+  - Dockerfile
+  - docker-compose.yml
+
+# Enable or disable heading anchors
+heading_anchors: false
+
+# Makes Aux links open in a new tab. Default is false
+aux_links_new_tab: false
+
+# Sort order for navigation links
+nav_sort: case_sensitive # Capital letters sorted before lowercase
+
+# Back to top link
+back_to_top: false
+back_to_top_text: "Back to top"
+
+# Color scheme currently only supports "dark", "light"/nil (default), or a custom scheme that you define
+color_scheme: nil
+
+# Google Analytics Tracking (optional)
+# e.g, UA-1234567-89
+# ga_tracking: UA-XXXXXXX-XX
+# ga_tracking_anonymize_ip: true
+
+plugins:
+  - jekyll-seo-tag
+
+kramdown:
+  syntax_highlighter_opts:
+    block:
+      line_numbers: false
+
+compress_html:
+  clippings: all
+  comments: all
+  endings: all
+  startings: []
+  blanklines: false
+  profile: false

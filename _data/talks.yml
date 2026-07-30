@@ -1,0 +1,58 @@
+# All talks. One entry per talk.
+#
+# Fields:
+#   title     — talk title (null for panels/untitled appearances)
+#   venue     — short venue string for the website
+#   venue_tex — full venue string (with date) used in the CV
+#   year, month
+#   topic     — groups talks into CV subsections; see TALK_TOPICS in sync.py
+#   selected  — true to show in the website's "Selected Talks" list
+#   video     — link to a recording
+#   links     — extra links, e.g., {slides: ...}
+
+- title: 'Why Do We Chase? Toward a Teleology of the Zoomies'
+  venue: Dogwood University Colloquium
+  year: 2025
+  month: Oct.
+  selected: true
+  video: https://example.com/talk-recording
+  links:
+    slides: https://example.com/talk-slides.pdf
+  topic: purpose_of_life
+  venue_tex: Dogwood University Colloquium, Oct. 2025.
+
+- title: 'The Golden Ratio of Food, Exercise, and Sleep'
+  venue: Workshop on Balanced Living, Squirrel State University
+  year: 2024
+  month: May
+  selected: true
+  video: null
+  topic: golden_ratio
+  venue_tex: Workshop on Balanced Living, Squirrel State University, May 2024.
+
+- title: 'Biomechanics of the Vertical Leap'
+  venue: Movement Science Seminar, Maltese Institute of Technology
+  year: 2023
+  month: Feb.
+  selected: null
+  video: null
+  topic: biomechanics
+  venue_tex: Movement Science Seminar, Maltese Institute of Technology, Feb. 2023.
+
+- title: null
+  venue: Panel on the Future of Treats, Dogwood Industry Summit
+  year: 2024
+  month: Nov.
+  selected: null
+  video: null
+  topic: other
+  venue_tex: Panel on the Future of Treats, Dogwood Industry Summit, Nov. 2024.
+
+- title: 'An Early Talk From Puppy Kindergarten'
+  venue: Student Seminar, University of Barkeley
+  year: 2015
+  month: Mar.
+  selected: null
+  video: null
+  topic: other
+  venue_tex: Student Seminar, University of Barkeley, Mar. 2015.

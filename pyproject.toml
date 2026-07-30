@@ -1,0 +1,7 @@
+[project]
+name = "academic-homepage"
+version = "0.1.0"
+description = "YAML-driven academic homepage + CV, kept in sync by sync.py"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["pyyaml"]

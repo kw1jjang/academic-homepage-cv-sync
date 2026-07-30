@@ -1,0 +1,56 @@
+The MIT License (MIT)
+
+Copyright (c) 2026 Kangwook Lee
+  Applies to the template and tooling written for this repository:
+  sync.py, CLAUDE.md, README.md, the schema documentation in _data/*.yml,
+  _sass/custom/custom.scss, and the non-generated scaffolding of index.md
+  and cv/CV.tex.
+  It does not cover the site content itself (publications, talks, people,
+  biography, photos, CV.pdf), which belongs to the site owner.
+
+Copyright (c) 2016 Patrick Marsceill
+  Applies to the Just the Docs theme vendored here:
+  _layouts/, _includes/, _sass/ (except _sass/custom/), assets/, 404.html.
+  The theme itself bundles a few third-party files under its own vendor/
+  directories — normalize.css, lunr.js, anchor_headings.html (c) Vladimir
+  Jimenez, and compress.html (c) Anatol Broder. Those are MIT licensed as
+  well and carry their own notices in place.
+
+Copyright (c) 2011 Trey Hunner
+  Applies to cv/resume.cls and the document skeleton of cv/CV.tex, derived
+  from the LaTeX resume class at https://github.com/treyhunner/resume, which
+  is MIT licensed. That work was reworked and redistributed as the "Medium
+  Length Professional CV" template by LaTeXTemplates.com; the copy vendored
+  here preserves the original author's own permissive notice, retained at
+  the top of cv/resume.cls.
+
+All of the above are licensed under the MIT terms below.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.
+
+
+---
+
+BUNDLED FONTS AND ICONS
+
+Font Awesome 4.7 — icon font files under SIL OFL 1.1, CSS under MIT.
+Academicons 1.9.1 — SIL OFL 1.1.
+
+These are included under their own licenses, which are more permissive than,
+but not identical to, the MIT terms above. See additional_icons/ for details.

@@ -1,0 +1,55 @@
+# Professional service.
+#
+# Fields:
+#   type     — senior_pc | editor | journal_reviewer | pc_reviewer | workshop_pc | advisory | membership
+#   role     — e.g., "Area Chair", "Action Editor"
+#   venue    — conference/journal/organization
+#   years    — display string, e.g., "2025, 2024, 2023"
+#   selected — true to show in the website's "Selected Services" list
+#              (senior_pc, editor, and advisory types only)
+
+# Senior Program Committee
+- type: senior_pc
+  role: Area Chair
+  venue: NeurIPS
+  years: "2025, 2024, 2023"
+  selected: true
+- type: senior_pc
+  role: Area Chair
+  venue: ICML
+  years: "2025, 2024"
+  selected: true
+
+# Journal Editor
+- type: editor
+  role: Action Editor
+  venue: Transactions on Doggie Life Research (TDLR)
+  years: "2025, 2024"
+  selected: true
+
+# Journal Reviewer
+- type: journal_reviewer
+  venue: Transactions on Doggie Life Sciences
+  years: "2016 -- present"
+
+# Conference Reviewer
+- type: pc_reviewer
+  venue: International Conference on Leash Representations (ICLR)
+  years: "2020 -- 2022"
+
+# Workshop Program Committee
+- type: workshop_pc
+  venue: ICML 2024 Workshop on Good Behavior
+
+# Advisory Roles
+- type: advisory
+  role: Chief Napping Officer
+  venue: Zoomies Inc.
+  years: "2024 -- present"
+  selected: true
+
+# Memberships
+- type: membership
+  role: Member
+  venue: International Association of Good Dogs (IAGD)
+  years: "2010 -- present"
