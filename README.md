@@ -7,7 +7,9 @@ A maintenance kit for an academic homepage **and** a LaTeX CV that never drift a
 - `index.md` — a single-page [Jekyll](https://jekyllrb.com/) website (Just-the-Docs theme, GitHub Pages ready)
 - `cv/CV.tex` → `CV.pdf` — a LaTeX CV, compiled and copied to the repo root so the website always serves the current version
 
-A `CLAUDE.md` file teaches your coding agent the workflow, so maintenance becomes: *"add my new NeurIPS paper, it got an oral"* → the agent edits `_data/publications.yml`, runs `python sync.py`, and both the website and the CV PDF are updated.
+An `AGENTS.md` file teaches your coding agent the workflow, so maintenance becomes: *"add my new NeurIPS paper, it got an oral"* → the agent edits `_data/publications.yml`, runs `python sync.py`, and both the website and the CV PDF are updated. (`CLAUDE.md` points at it, so Claude Code picks it up too.)
+
+It also tells the agent what to do when YAML *isn't* enough: hand-written CV sections go outside the `SYNC` markers, and extending `sync.py` itself — new field, new section, new person role — is a documented, expected move rather than off-limits.
 
 ## How it works
 
